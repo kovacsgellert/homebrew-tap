@@ -1,6 +1,6 @@
 cask "kanata-gui" do
-  version "0.2.0"
-  sha256 "4c71a834304fccd7c3c40fc7b3be47d79562bad837e3fa7e9a760f0cfdef706f"
+  version "0.2.1"
+  sha256 "d03669171418b7f8192303052c4fda2dcf937f9136272d5843655fb058be0f74"
 
   url "https://github.com/kovacsgellert/kanata-gui-mac/releases/download/#{version}/kanata-gui-#{version}-macos-arm64.dmg"
   name "KanataGUI"
