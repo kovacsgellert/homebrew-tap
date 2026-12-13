@@ -1,10 +1,10 @@
 cask "dock-utils" do
-  version "2.4.0"
-  sha256 "c3909dd498f9f85d86eb47a1206efa87e05da96432064142b21360cca7973946"
+  version "2.5.0"
+  sha256 "e05918e9d916c137cd322ef8fdce89d51bb0a7b50ba65477700d4fbf07404f1c"
 
   url "https://github.com/kovacsgellert/dock-utils-mac/releases/download/#{version}/dock-utils-#{version}-macos-universal.dmg"
   name "DockUtils"
-  desc "Dock number shortcuts, Dock clones and per-window Dock icons"
+  desc "Dock number shortcuts, Dock clones and a Dock replacement"
   homepage "https://github.com/kovacsgellert/dock-utils-mac"
 
   livecheck do
@@ -20,6 +20,7 @@ cask "dock-utils" do
     "~/.config/dock-shortcuts",
     "~/.config/dock-utils",
     "~/Library/Application Support/com.kovacsgellert.dock-utils",
+    "~/Library/Application Support/DockUtils",
     "~/Library/LaunchAgents/com.kovacsgellert.dock-shortcuts.plist",
     "~/Library/LaunchAgents/com.kovacsgellert.dock-utils.plist",
   ]
