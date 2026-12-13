@@ -1,6 +1,6 @@
 cask "dock-utils" do
-  version "2.5.0"
-  sha256 "e05918e9d916c137cd322ef8fdce89d51bb0a7b50ba65477700d4fbf07404f1c"
+  version "2.6.0"
+  sha256 "dad43ab51e224fae2953e121ac7bc1cd3880b2d2607530c155d73ac2200cf28b"
 
   url "https://github.com/kovacsgellert/dock-utils-mac/releases/download/#{version}/dock-utils-#{version}-macos-universal.dmg"
   name "DockUtils"
